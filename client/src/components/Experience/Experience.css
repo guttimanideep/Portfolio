@@ -1,0 +1,90 @@
+.timeline {
+  position: relative;
+  max-width: 820px;
+  padding-left: 2.5rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute; left: 0; top: 12px; bottom: 12px; width: 1px;
+  background: linear-gradient(to bottom, var(--accent), var(--accent2), transparent);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2.5rem;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+
+.timeline-dot {
+  position: absolute;
+  left: -2.5rem;
+  top: 1.4rem;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  border: 2px solid var(--black);
+}
+.dot-accent { background: var(--accent); box-shadow: 0 0 14px var(--accent); }
+.dot-accent2 { background: var(--accent2); box-shadow: 0 0 14px var(--accent2); }
+.dot-silver { background: var(--silver-dim); box-shadow: 0 0 8px var(--silver-dim); }
+
+.timeline-content {
+  padding: 1.8rem 2rem;
+  border-radius: 10px;
+}
+
+.tl-date {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.tl-role {
+  font-family: var(--font-display);
+  font-size: 1rem; font-weight: 600;
+  color: var(--silver-bright);
+  margin-bottom: 0.25rem;
+}
+
+.tl-company {
+  font-size: 0.84rem;
+  color: var(--silver-dim);
+  margin-bottom: 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+}
+
+.tl-desc {
+  color: var(--silver-dim);
+  font-size: 0.88rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.tl-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.skill-tag {
+  padding: 0.24rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--silver-dim);
+  background: rgba(255,255,255,0.025);
+  transition: all 0.2s;
+}
+.skill-tag:hover { border-color: var(--accent); color: var(--accent); }
+
+@media (max-width: 600px) {
+  .timeline { padding-left: 1.8rem; }
+  .timeline-content { padding: 1.4rem 1.2rem; }
+}
